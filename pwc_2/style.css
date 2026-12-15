@@ -1,0 +1,37 @@
+.parr {
+    width: 900;
+    
+    font-family: arial;
+    font-size: 20px;
+    text-align: justify;
+}
+#imag {
+    margin-left: 120px;
+    margin-right: 120px;
+    height: 350px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+
+    background-color: antiquewhite;
+    text-align: center;
+}
+.lis {
+    font-family: arial;
+    color: teal;
+    font-size: 20px;
+}
+.tab {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 700px;  /* yoink, se debería mover al extremo derecho de la pantalla */
+    padding-right: 10px;
+
+    background-color: rgb(11, 11, 11); /* al parecer rgb() es un método para el color? */
+    color: whitesmoke;
+    font-family: arial;
+    font-size: 18px;
+}
+#conc {
+    font-size: 16px;
+    text-align: center;
+}
