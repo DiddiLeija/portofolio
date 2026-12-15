@@ -1,0 +1,41 @@
+.cuadr {
+    /* el cuadro detrás del formulario */
+    background-color: aquamarine;
+}
+.reg {
+    /* el formulario en sí */
+    background-color: antiquewhite;
+    font-family: arial;
+    margin-left: 400px;
+    margin-right: 400px;
+}
+#titl {
+    /* el título (pude usar solo h3 en vez de un div?) */
+    background-color: burlywood;
+    text-align: center;
+    font-size: 20px;
+}
+#sub {
+    /* el espacio del botón submit, el fondo del mismo */
+    background-color: burlywood;
+    text-align: center;
+}
+input[type=submit] {
+    /* modifica todos los botones de tipo submit, en este caso solo uno? */
+    background-color: green;
+    color: aliceblue;
+}
+input[type=text] {
+    /* retoque de color para los campos de texto */
+    background-color: whitesmoke;
+}
+textarea {
+    /* retoque de color para el textarea */
+    background-color: whitesmoke;
+}
+.conc {
+    /* texto del copyright */
+    background-color: blue;
+    color: burlywood;
+    text-align: center;
+}
