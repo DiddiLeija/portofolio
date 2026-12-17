@@ -1,0 +1,31 @@
+#tit {
+    text-align: center;
+    font-family: arial;
+    font-size: 20px;
+    background-color: darkslategrey;
+    color: whitesmoke;
+}
+.calc {
+    text-align: center;
+    font-family: arial;
+    font-size: 15px;
+    background-color: darkseagreen;
+    padding-bottom: 20px;
+}
+label[id=result] {
+    background-color: whitesmoke;
+    font-size: 18px;
+    padding-bottom: 1px;
+    padding-top: 1px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+button {
+    background-color: blanchedalmond;
+    color: black;
+    padding: 1px 5px 1px 5px;
+}
+#conc {
+    background-color: gray;
+    text-align: center;
+}
